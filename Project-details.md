@@ -8,6 +8,31 @@
 <br/>
 
 # Sever
+## 학습
+### 1. 멀티쓰레드 프로그래밍
+- 원자적 연산을 위해 atomic과 compare_exchange_strong() 함수 등 학습.
+- 쓰레드 마다 자신의 저장소로 사용할 수 있는 Thread Local Storage 학습.
+- ThreadManager 클래스로 TLS 초기화 및 콜백 함수를 받아서 실행 학습.
+- 읽기와 쓰기 작업에 따라 적용할 수 있도록 Reader-Writer Lock을 SpinLock 방식으로 구현하고 RAII를 사용한 Lock 클래스 구현 학습.
+
+### 2. 메모리 관리
+- 특정 객체가 참조되고 있음에도, 삭제하면서 발생하는 문제를 관리하기 위한 Reference Counting 개념 학습.
+- 스마트 포인터 학습.
+- 기본 new, delete 연산자 대신에 커스터마이징한 Allocator를 사용하는 방식을 학습.
+- 메모리를 삭제하고 접근도 막음으로써 오염된 메모리에 접근을 차단하는 것으로, 개발 단계에서 유용한 Stomp 방식 Allocator을 학습.
+- STL에서도 마찬가지로 new, delete 대신에 사용하도록 STL Allocator 학습.
+- 메모리 풀과 오브젝트 풀 학습.
+
+### 3. 네트워크 프로그래밍
+- 소켓 프로그래밍 기본 학습.
+- TCP와 UDP의 특징 및 연결 학습.
+- 다양한 소켓 옵션에 대한 학습.
+- ::ioctlsocket() 함수를 사용한 논블로킹 소켓 학습.
+- 다양한 소켓 모델 학습.(select, WSAEventSelect, Overlapped(이벤트/콜백), Completion Port)
+
+
+<br/>
+
 ## 1. 구현 소개
 
 
